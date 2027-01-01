@@ -1,0 +1,66 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 4342 >> stream
+q
+0.35 0.18 0.65 RG
+1.4 w
+54 701 m 558 701 l S
+0.78 0.75 0.90 RG
+0.6 w
+54 669 m 558 669 l S
+54 591 m 558 591 l S
+54 470 m 558 470 l S
+54 386 m 558 386 l S
+54 201 m 558 201 l S
+Q
+BT /F2 25 Tf 0.28 0.12 0.52 rg 1 0 0 1 54 748 Tm (RITIKA DESHMUKH) Tj ET
+BT /F1 11.5 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 728 Tm (2nd-Year Computer Science Engineering Student  |  Pune, India) Tj ET
+BT /F1 8.9 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 711 Tm (Email: ritika.deshmukh@example.com  |  GitHub: github.com/ritika-deshmukh-dev  |  LinkedIn: linkedin.com/in/ritika-deshmukh-dev) Tj ET
+BT /F2 11 Tf 0.28 0.12 0.52 rg 1 0 0 1 54 675 Tm (SUMMARY) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 657 Tm (Detail-oriented 2nd-year B.Tech CSE student at Meridian Institute of Technology, Pune with strong) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 644 Tm (foundations in frontend web development, C++, Python, and data structures. Passionate about building) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 631 Tm (responsive digital experiences and collaborating on campus engineering initiatives.) Tj ET
+BT /F2 11 Tf 0.28 0.12 0.52 rg 1 0 0 1 54 597 Tm (EDUCATION) Tj ET
+BT /F2 10 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 577 Tm (B.Tech in Computer Science & Engineering  |  2025 - 2029 \(2nd Year\)) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 562 Tm (Meridian Institute of Technology, Pune  |  CGPA: 8.9 / 10 \(First 3 Semesters\)) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 548 Tm (Coursework: Data Structures & Algorithms, OOP, Web Technologies, DBMS, Operating Systems) Tj ET
+BT /F2 10 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 526 Tm (Higher Secondary Education \(Class XII - Science\)  |  2023 - 2025) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 511 Tm (Sahyadri Junior College of Science, Pune  |  HSC Aggregate: 94.2%) Tj ET
+BT /F2 11 Tf 0.28 0.12 0.52 rg 1 0 0 1 54 476 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 457 Tm (Web Technologies: HTML5, CSS3, JavaScript, Tailwind CSS, Responsive Web Design) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 442 Tm (Programming Languages: C, C++, Python, Java) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 427 Tm (Tools & Practices: Git, GitHub, VS Code, Figma Basics, SQL Basics) Tj ET
+BT /F2 11 Tf 0.28 0.12 0.52 rg 1 0 0 1 54 392 Tm (SELECTED PROJECTS) Tj ET
+BT /F2 10 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 372 Tm (1. Ritika's Personal Portfolio  \(HTML5, Tailwind CSS, JavaScript\)) Tj ET
+BT /F1 9.3 Tf 0.12 0.13 0.22 rg 1 0 0 1 68 357 Tm (Responsive dark glassmorphism portfolio featuring scroll-spy nav, interactive project preview modal,) Tj ET
+BT /F1 9.3 Tf 0.12 0.13 0.22 rg 1 0 0 1 68 344 Tm (category filters, mobile drawer, and validated contact workflow.) Tj ET
+BT /F2 10 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 321 Tm (2. Element - Online Shopping Website  \(HTML5, CSS3, Tailwind CSS, JavaScript\)) Tj ET
+BT /F1 9.3 Tf 0.12 0.13 0.22 rg 1 0 0 1 68 306 Tm (Minimalist e-commerce storefront mockup showcasing audio, footwear, and watch cards with cart) Tj ET
+BT /F1 9.3 Tf 0.12 0.13 0.22 rg 1 0 0 1 68 293 Tm (quantity tracking and live subtotal calculation.) Tj ET
+BT /F2 10 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 270 Tm (3. Gastro - Online Food Ordering App  \(HTML5, Tailwind CSS, JavaScript, LocalStorage\)) Tj ET
+BT /F1 9.3 Tf 0.12 0.13 0.22 rg 1 0 0 1 68 255 Tm (Interactive food ordering interface with gourmet menu filters, rating badges, real-time order) Tj ET
+BT /F1 9.3 Tf 0.12 0.13 0.22 rg 1 0 0 1 68 242 Tm (summary sidebar, and persistent LocalStorage cart state.) Tj ET
+BT /F2 11 Tf 0.28 0.12 0.52 rg 1 0 0 1 54 207 Tm (ACHIEVEMENTS & CERTIFICATIONS) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 188 Tm (- Responsive Web Design & UI Certification - Meta Front-End Foundations \(Sample\), 2026) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 172 Tm (- Campus CodeSprint 2026 Finalist - 2nd Runner-Up \(Web & UI Track, 40+ teams\), 2026) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 156 Tm (- Git, GitHub & Open-Source Bootcamp - Meridian ACM Student Chapter, 2026) Tj ET
+BT /F1 9.4 Tf 0.12 0.13 0.22 rg 1 0 0 1 54 140 Tm (- Problem Solving: 150+ Data Structures & Algorithms problems solved in C++ & Python) Tj ET
+BT /F1 8.2 Tf 0.45 0.42 0.58 rg 1 0 0 1 54 62 Tm (Fictional sample resume created for demonstration purposes. Contains no real personal information.) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+4790
+%%EOF
